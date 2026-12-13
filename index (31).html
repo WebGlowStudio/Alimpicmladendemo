@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polovni delovi Audi & VW | Alimpić</title>
+<meta name="description" content="Originalni polovni delovi za Audi i Volkswagen, modeli od 2004. do 2020. Golf, Passat, Tiguan, Touran, Caddy, Audi A3, A4, A5, Q3, Q5. Pozovite 064 839 4079.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<style>
+:root{
+  --bg:#0b0b0c; --bg2:#141416; --card:#1a1a1d; --line:#2a2a2e;
+  --red:#e0201b; --red2:#ff3b30; --text:#f2f2f2; --muted:#a3a3a8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.brand{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.1}
+.wrap{max-width:1150px;margin:0 auto;padding:0 20px}
+.red{color:var(--red2)}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{font-size:22px;font-weight:700}
+.brand span{color:var(--red2)}
+.links{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:600;padding:12px 22px;border-radius:8px;border:0;cursor:pointer;font-size:15px;transition:.2s;font-family:inherit}
+.btn:hover{background:var(--red2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--red2);background:transparent}
+.btn svg{width:18px;height:18px}
+@media(max-width:820px){.links{display:none}}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:90px 0 80px;
+  background:radial-gradient(ellipse at 80% 20%,rgba(224,32,27,.28),transparent 55%),
+             radial-gradient(ellipse at 10% 90%,rgba(224,32,27,.12),transparent 50%),var(--bg)}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--red2);border:1px solid rgba(255,59,48,.4);padding:6px 14px;border-radius:30px;margin-bottom:22px}
+.hero h1{font-size:clamp(44px,7vw,82px);font-weight:700}
+.hero h1 .r{color:var(--red2);display:block}
+.hero p{color:var(--muted);font-size:18px;margin:22px 0 30px;max-width:520px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.phone-big{font-family:Oswald,sans-serif;font-size:clamp(30px,4vw,42px);font-weight:700;margin-top:30px;display:flex;align-items:center;gap:12px}
+.phone-big svg{width:34px;height:34px;color:var(--red2)}
+.years{justify-self:center;width:min(340px,80vw);aspect-ratio:1;border-radius:50%;border:3px solid var(--red);display:grid;place-items:center;text-align:center;background:radial-gradient(circle,#1d1d20,#0e0e10);box-shadow:0 0 80px rgba(224,32,27,.35),inset 0 0 40px rgba(0,0,0,.8);position:relative}
+.years::before{content:"";position:absolute;inset:16px;border-radius:50%;border:1px dashed rgba(255,255,255,.15);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.years small{display:block;font-size:14px;color:var(--muted);letter-spacing:3px;text-transform:uppercase}
+.years b{font-family:Oswald;font-size:64px;display:block;line-height:1}
+.years i{font-style:normal;color:var(--red2);font-family:Oswald;font-size:20px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.years{width:240px}.years b{font-size:48px}}
+
+/* STRIP */
+.strip{background:var(--red);overflow:hidden;white-space:nowrap;padding:14px 0}
+.strip div{display:inline-block;animation:marq 30s linear infinite;font-family:Oswald;font-size:20px;font-weight:600;text-transform:uppercase}
+.strip span{margin:0 26px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:90px 0}
+.head{text-align:center;margin-bottom:50px}
+.head h2{font-size:clamp(32px,5vw,48px)}
+.head p{color:var(--muted);margin-top:10px}
+
+/* FEATURES */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 22px;transition:.25s}
+.f:hover{border-color:var(--red);transform:translateY(-4px)}
+.f .ic{width:50px;height:50px;border-radius:12px;background:rgba(224,32,27,.14);display:grid;place-items:center;color:var(--red2);margin-bottom:16px}
+.f .ic svg{width:26px;height:26px}
+.f h3{font-size:20px;margin-bottom:6px}
+.f p{color:var(--muted);font-size:15px}
+@media(max-width:900px){.feat{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.feat{grid-template-columns:1fr}}
+
+/* MODELS */
+#modeli{background:var(--bg2)}
+.tabs{display:flex;justify-content:center;gap:10px;margin-bottom:30px}
+.tabs button{font-family:Oswald;font-size:18px;text-transform:uppercase;background:var(--card);color:var(--muted);border:1px solid var(--line);padding:10px 28px;border-radius:8px;cursor:pointer}
+.tabs button.on{background:var(--red);color:#fff;border-color:var(--red)}
+.models{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;cursor:pointer;transition:.2s;position:relative;overflow:hidden}
+.m:hover{border-color:var(--red)}
+.m::after{content:"→";position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--red2);font-size:20px;opacity:0;transition:.2s}
+.m:hover::after{opacity:1;right:14px}
+.m h3{font-size:24px}
+.m span{color:var(--muted);font-size:14px}
+.note{text-align:center;color:var(--muted);margin-top:24px;font-size:15px}
+
+/* PARTS */
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 14px;text-align:center;transition:.2s}
+.p:hover{border-color:var(--red)}
+.p svg{width:36px;height:36px;color:var(--red2);margin-bottom:10px}
+.p b{display:block;font-weight:600}
+
+/* FORM */
+#upit{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.formbox{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:start}
+.info{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px}
+.info h3{font-size:28px;margin-bottom:12px}
+.info p{color:var(--muted);margin-bottom:22px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.row svg{width:22px;height:22px;color:var(--red2);flex-shrink:0}
+.row small{display:block;color:var(--muted);font-size:13px}
+.row b{font-weight:600;word-break:break-all}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .full{grid-column:1/-1}
+label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:13px 14px;border-radius:8px;font-family:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+textarea{resize:vertical;min-height:90px}
+.send{display:flex;gap:10px;flex-wrap:wrap}
+.send .btn{flex:1;justify-content:center}
+.wa{background:#1fa855}.wa:hover{background:#25c264}
+.vb{background:#7360f2}.vb:hover{background:#8574ff}
+.hint{font-size:13px;color:var(--muted)}
+@media(max-width:820px){.formbox{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:780px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--red2);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:12px}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:40px 0 90px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* floating call */
+.fabs{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:14px}
+.fab.ig{background:linear-gradient(45deg,#f9a825,#e1306c 50%,#833ab4);animation:none;box-shadow:0 8px 30px rgba(225,48,108,.45)}
+.fab{width:62px;height:62px;border-radius:50%;background:var(--red);display:grid;place-items:center;box-shadow:0 8px 30px rgba(224,32,27,.5);animation:pulse 2s infinite}
+.fab svg{width:28px;height:28px;color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(224,32,27,.6)}70%{box-shadow:0 0 0 18px rgba(224,32,27,0)}100%{box-shadow:0 0 0 0 rgba(224,32,27,0)}}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h2V7h4V5h4v2h3l2 3h2v6h-2l-2 3H8l-2-2H4z"/><path d="M2 11v4"/></symbol>
+  <symbol id="i-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="i-door" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M15 12h.01"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+  <symbol id="i-wheel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M12 2v7M12 15v7M2 12h7M15 12h7"/></symbol>
+  <symbol id="i-seat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h6l-1 10h7l1 8H6z"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-cog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="brand">Polovni <span>delovi</span></a>
+    <div class="links">
+      <a href="#prednosti">Zašto mi</a>
+      <a href="#modeli">Modeli</a>
+      <a href="#delovi">Delovi</a>
+      <a href="#upit">Upit</a>
+    </div>
+    <a href="tel:+381648394079" class="btn"><svg><use href="#i-phone"/></svg>Pozovi</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Originalni polovni delovi</span>
+      <h1>Audi & VW<span class="r">delovi</span></h1>
+      <p>Veliki izbor proverenih, originalnih delova za Audi i Volkswagen modele od 2004. do 2020. godine — po povoljnim cenama i uz brzu dostavu.</p>
+      <div class="cta">
+        <a href="#upit" class="btn"><svg><use href="#i-search"/></svg>Pronađi deo</a>
+        <a href="#modeli" class="btn ghost">Pogledaj modele</a>
+      </div>
+      <a href="tel:+381648394079" class="phone-big"><svg><use href="#i-phone"/></svg>064 839 4079</a>
+    </div>
+    <div class="years">
+      <div><small>Modeli</small><b>2004</b><i>do</i><b>2020</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="strip"><div>
+  <span>Golf 5 · 6 · 7</span><span>Passat B6 · B7 · B8</span><span>Golf Plus</span><span>Touran</span><span>Tiguan</span><span>Caddy</span><span>Audi A3 · A4 · A5</span><span>Q3 · Q5</span>
+  <span>Golf 5 · 6 · 7</span><span>Passat B6 · B7 · B8</span><span>Golf Plus</span><span>Touran</span><span>Tiguan</span><span>Caddy</span><span>Audi A3 · A4 · A5</span><span>Q3 · Q5</span>
+</div></div>
+
+<section id="prednosti">
+  <div class="wrap">
+    <div class="head reveal"><h2>Zašto <span class="red">kod nas</span></h2><p>Pravi deo, za pravi auto, bez lutanja.</p></div>
+    <div class="feat">
+      <div class="f reveal"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Originalni delovi</h3><p>Samo originalni fabrički delovi skinuti sa Audi i VW vozila.</p></div>
+      <div class="f reveal"><div class="ic"><svg><use href="#i-gear"/></svg></div><h3>Provereni</h3><p>Delovi visokog kvaliteta, provereni pre prodaje.</p></div>
+      <div class="f reveal"><div class="ic"><svg><use href="#i-search"/></svg></div><h3>Veliki izbor</h3><p>Od motora i menjača do farova i sitnih delova enterijera.</p></div>
+      <div class="f reveal"><div class="ic"><svg><use href="#i-truck"/></svg></div><h3>Brza dostava</h3><p>Povoljne cene i brzo slanje — javite se i deo stiže do vas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="modeli">
+  <div class="wrap">
+    <div class="head reveal"><h2>Modeli <span class="red">koje pokrivamo</span></h2><p>Klikni na model i odmah pošalji upit.</p></div>
+    <div class="tabs">
+      <button class="on" data-b="vw">Volkswagen</button>
+      <button data-b="audi">Audi</button>
+    </div>
+    <div class="models" id="models"></div>
+    <p class="note">Ne vidiš svoj model? Pozovi — vrlo verovatno imamo ono što ti treba.</p>
+  </div>
+</section>
+
+<section id="delovi">
+  <div class="wrap">
+    <div class="head reveal"><h2>Šta <span class="red">imamo</span></h2><p>Delovi za sve sklopove vozila.</p></div>
+    <div class="parts">
+      <div class="p reveal"><svg><use href="#i-engine"/></svg><b>Motori i delovi motora</b></div>
+      <div class="p reveal"><svg><use href="#i-cog"/></svg><b>Menjači</b></div>
+      <div class="p reveal"><svg><use href="#i-door"/></svg><b>Karoserija i vrata</b></div>
+      <div class="p reveal"><svg><use href="#i-light"/></svg><b>Farovi i štop svetla</b></div>
+      <div class="p reveal"><svg><use href="#i-bolt"/></svg><b>Elektrika i elektronika</b></div>
+      <div class="p reveal"><svg><use href="#i-wheel"/></svg><b>Trap i kočnice</b></div>
+      <div class="p reveal"><svg><use href="#i-seat"/></svg><b>Enterijer i sedišta</b></div>
+      <div class="p reveal"><svg><use href="#i-snow"/></svg><b>Hlađenje i klima</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="upit">
+  <div class="wrap">
+    <div class="head reveal"><h2>Pošalji <span class="red">upit za deo</span></h2><p>Popuni par polja i poruka je spremna za slanje.</p></div>
+    <div class="formbox">
+      <div class="info reveal">
+        <h3>Kontakt</h3>
+        <p>Najbrže je da pozoveš ili pošalješ poruku sa modelom, godištem i nazivom dela. Ako imaš broj šasije, još bolje.</p>
+        <a class="row" href="tel:+381648394079"><svg><use href="#i-phone"/></svg><div><small>Telefon</small><b>064 839 4079</b></div></a>
+        <a class="row" href="mailto:alimpicmladen@gmail.com"><svg><use href="#i-mail"/></svg><div><small>E-mail</small><b>alimpicmladen@gmail.com</b></div></a>
+        <a class="row" href="https://instagram.com/alimpicmladen" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg><div><small>Instagram</small><b>@alimpicmladen</b></div></a>
+      </div>
+      <form id="f" class="reveal" onsubmit="return false">
+        <div><label>Marka</label><select id="marka"><option>Volkswagen</option><option>Audi</option></select></div>
+        <div><label>Model</label><select id="model"></select></div>
+        <div><label>Godište</label><select id="god"></select></div>
+        <div><label>Motor (opciono)</label><input id="motor" placeholder="npr. 2.0 TDI"></div>
+        <div class="full"><label>Koji deo tražiš?</label><input id="deo" placeholder="npr. levi far, alternator, menjač..."></div>
+        <div class="full"><label>Broj šasije (opciono)</label><input id="vin" placeholder="VIN broj"></div>
+        <div><label>Ime</label><input id="ime" placeholder="Tvoje ime"></div>
+        <div><label>Napomena</label><input id="nap" placeholder="Grad, dodatne info..."></div>
+        <div class="full send">
+          <button type="button" class="btn wa" onclick="send('wa')"><svg><use href="#i-chat"/></svg>WhatsApp</button>
+          <button type="button" class="btn vb" onclick="send('vb')"><svg><use href="#i-chat"/></svg>Viber</button>
+          <button type="button" class="btn" onclick="send('sms')"><svg><use href="#i-chat"/></svg>SMS</button>
+        </div>
+        <p class="full hint" id="hint">Poruka se automatski popunjava — samo pritisneš pošalji.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head reveal"><h2>Česta <span class="red">pitanja</span></h2></div>
+    <div class="faq">
+      <details class="reveal"><summary>Da li su delovi originalni?</summary><p>Da, prodajemo originalne polovne delove skinute sa Audi i Volkswagen vozila.</p></details>
+      <details class="reveal"><summary>Kako da budem siguran da deo odgovara mom autu?</summary><p>Pošalji model, godište, motor i po mogućstvu broj šasije — proverićemo da li deo odgovara pre slanja.</p></details>
+      <details class="reveal"><summary>Da li šaljete delove?</summary><p>Da, delove šaljemo brzom dostavom. Detalje o slanju i plaćanju dogovaramo telefonom.</p></details>
+      <details class="reveal"><summary>Ne vidim deo koji mi treba na sajtu?</summary><p>Na sajtu nisu izlistani svi delovi — pozovi ili pošalji upit, stanje se stalno menja.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><span class="brand" style="color:#fff">Polovni <span>delovi</span></span><br>Audi & VW · modeli 2004–2020</div>
+    <div>064 839 4079 · alimpicmladen@gmail.com<br>© <span id="y"></span> Sva prava zadržana</div>
+  </div>
+</footer>
+
+<div class="fabs">
+  <a href="https://ig.me/m/alimpicmladen" target="_blank" rel="noopener" class="fab ig" aria-label="Instagram DM"><svg><use href="#i-ig"/></svg></a>
+  <a href="tel:+381648394079" class="fab" aria-label="Pozovi"><svg><use href="#i-phone"/></svg></a>
+</div>
+
+<script>
+const PHONE='381648394079';
+const DATA={
+  vw:[['Golf 5','2004–2008'],['Golf 6','2008–2012'],['Golf 7','2012–2020'],['Golf Plus','2005–2014'],['Passat B6','2005–2010'],['Passat B7','2010–2014'],['Passat B8','2014–2020'],['Touran 1','2004–2010'],['Touran 2','2010–2015'],['Touran 3','2015–2020'],['Tiguan 1','2007–2016'],['Tiguan 2','2016–2020'],['Caddy','2004–2020']],
+  audi:[['A3','2004–2020'],['A4','2004–2020'],['A5','2007–2020'],['Q3','2011–2020'],['Q5','2008–2020']]
+};
+const grid=document.getElementById('models'),marka=document.getElementById('marka'),model=document.getElementById('model'),god=document.getElementById('god');
+
+function renderModels(b){
+  grid.innerHTML=DATA[b].map(m=>`<div class="m" data-b="${b}" data-m="${m[0]}"><h3>${m[0]}</h3><span>${m[1]}</span></div>`).join('');
+  grid.querySelectorAll('.m').forEach(el=>el.onclick=()=>{
+    marka.value=el.dataset.b==='vw'?'Volkswagen':'Audi';fillModels();model.value=el.dataset.m;
+    document.getElementById('upit').scrollIntoView();setTimeout(()=>document.getElementById('deo').focus(),600);
+  });
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderModels(b.dataset.b);
+});
+function fillModels(){
+  const k=marka.value==='Audi'?'audi':'vw';
+  model.innerHTML=DATA[k].map(m=>`<option>${m[0]}</option>`).join('')+'<option>Drugi model</option>';
+}
+marka.onchange=fillModels;
+god.innerHTML='<option value="">Izaberi</option>'+Array.from({length:17},(_,i)=>`<option>${2020-i}</option>`).join('');
+fillModels();renderModels('vw');
+
+function msg(){
+  const v=id=>document.getElementById(id).value.trim();
+  let t=`Pozdrav, tražim deo:\n${v('deo')||'(deo)'}\nVozilo: ${marka.value} ${model.value}${v('god')?', '+v('god'):''}${v('motor')?', '+v('motor'):''}`;
+  if(v('vin'))t+=`\nŠasija: ${v('vin')}`;
+  if(v('nap'))t+=`\nNapomena: ${v('nap')}`;
+  if(v('ime'))t+=`\n${v('ime')}`;
+  return t;
+}
+function send(how){
+  if(!document.getElementById('deo').value.trim()){document.getElementById('deo').focus();document.getElementById('hint').textContent='Upiši koji deo tražiš.';return;}
+  const t=encodeURIComponent(msg());
+  if(how==='wa')location.href=`https://wa.me/${PHONE}?text=${t}`;
+  else if(how==='sms')location.href=`sms:+${PHONE}?body=${t}`;
+  else{
+    try{navigator.clipboard.writeText(msg())}catch(e){}
+    document.getElementById('hint').textContent='Poruka je kopirana — nalepi je u Viber chat.';
+    location.href=`viber://chat?number=%2B${PHONE}`;
+  }
+}
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
